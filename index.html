@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Availability</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>📅 Team Scheduler</h1>
+            <p>Select your available slots (Mon-Fri, 9am-4pm)</p>
+        </header>
+
+        <div class="controls">
+            <input type="text" id="username" placeholder="Enter your name..." />
+            <div class="legend">
+                <span class="box available"></span> Available
+                <span class="box unavailable"></span> Busy
+            </div>
+        </div>
+
+        <div class="schedule-grid" id="grid">
+            </div>
+
+        <button id="saveBtn">Save My Availability</button>
+        
+        <div id="output">
+            <h3>Saved Team Data:</h3>
+            <ul id="teamList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
